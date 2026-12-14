@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingresar | Sistema de inventario y precios</title>
+  <link rel="stylesheet" href="/compartido/estilos.css">
+</head>
+<body>
+  <div class="centrado">
+    <section class="panel">
+      <h1 class="titulo-login">Inventario y control de precios</h1>
+      <p class="aviso">Ingrese con su correo y clave para continuar.</p>
+      <form id="form" autocomplete="on" novalidate>
+        <div class="acceso" role="radiogroup" aria-label="Tipo de acceso">
+          <label><input type="radio" name="acceso" value="VENDEDOR" checked> Vendedor</label>
+          <label><input type="radio" name="acceso" value="DUENO"> Dueño</label>
+        </div>
+        <div class="rejilla una-col">
+          <label>Correo <input id="email" type="email" name="email" autocomplete="username" required></label>
+          <label>Clave <input id="clave" type="password" name="clave" autocomplete="current-password" required></label>
+        </div>
+        <button type="submit" id="entrar" class="primario ancho">Ingresar</button>
+        <p id="msj" class="mensaje" role="alert"></p>
+      </form>
+      <p class="pie">Prototipo con datos de ejemplo. Las cuentas de prueba están en la guía de uso.</p>
+    </section>
+  </div>
+  <script type="module" src="/login/login.js"></script>
+</body>
+</html>

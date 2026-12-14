@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mostrador | Sistema de inventario y precios</title>
+  <link rel="stylesheet" href="/compartido/estilos.css">
+</head>
+<body>
+  <header class="barra"><div class="barra-int">
+    <div><h1 id="negocio">Mostrador</h1><p id="usuario"></p></div>
+    <div class="acciones"><button class="claro" id="salir" type="button">Salir</button></div>
+  </div></header>
+  <main>
+    <section class="panel">
+      <h2>Buscar producto y registrar venta</h2>
+      <input id="buscar" type="search" placeholder="Buscar por nombre o código" aria-label="Buscar producto" maxlength="60">
+      <p id="msj" class="mensaje" role="status"></p>
+      <div id="productos"></div>
+    </section>
+    <section class="panel">
+      <h2>Mis ventas de hoy</h2>
+      <div id="total" class="aviso"></div>
+      <ul class="lista" id="ventas"></ul>
+    </section>
+  </main>
+  <script type="module" src="/vendedor/vendedor.js"></script>
+</body>
+</html>
